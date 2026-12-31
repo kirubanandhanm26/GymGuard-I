@@ -1,0 +1,6 @@
+{
+  "name": "GymGuard – Gym Management Admin Suite",
+  "description": "Gym management, attendance tracking, membership renewal monitoring, and rule-based member churn analysis dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
